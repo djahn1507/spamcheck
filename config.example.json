@@ -1,0 +1,16 @@
+{
+    "imap": {
+        "server": "imap.gmx.net",
+        "port": 993,
+        "email": "deine-email@gmx.de",
+        "password": "dein-app-passwort"
+    },
+    "ollama": {
+        "url": "http://localhost:11434",
+        "model": "gemma3"
+    },
+    "folders": {
+        "source": "INBOX",
+        "spam": "AI-Spam"
+    }
+}
